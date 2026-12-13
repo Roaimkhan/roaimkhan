@@ -1,16 +1,25 @@
-<img src="./assets/f117.png" align="right" width="240" alt="F-117 Nighthawk" />
-
-# Roaim Khan
-
-**Software & Infrastructure Engineer · BSAI @ Air University**
-
-I build low-level systems, cloud-native infrastructure, and applied AI tooling—working across **C++**, **Python**, and **Go** from container/GPU orchestration and runtime internals to agentic execution systems and regular upstream open-source patches.
-
-**Focus:** Kubernetes internals (`kubectl`, CSI, DRA), GPU scheduling & device plumbing, distributed C++ training (LibTorch), and agentic/MCP tooling.  
-**Location:** Islamabad, Pakistan · **GitHub:** [@Roaimkhan](https://github.com/Roaimkhan)
-
-<br clear="right" />
-
+<table>
+  <tr>
+    <td width="67%" valign="top">
+      <h1>Roaim</h1>
+      <p><strong>Software & Infrastructure Engineer · BSAI @ Air University</strong></p>
+      <p>
+        I build low-level systems, cloud-native infrastructure, and applied AI tooling—working across
+        <strong>C++</strong>, <strong>Python</strong>, and <strong>Go</strong> from container/GPU orchestration and
+        runtime internals to agentic execution systems and regular upstream open-source patches.
+      </p>
+      <p>
+        <strong>Focus:</strong> Kubernetes internals (<code>kubectl</code>, CSI, DRA), GPU scheduling & device plumbing,
+        distributed C++ training (LibTorch), and agentic/MCP tooling.<br />
+<strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/roaimkhan">roaimkhan</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/f117.png" alt="F-117 Nighthawk" />
+      <p align="center"><sub><em>"We don't rise to the level of our goals,</br> we fall to the level of our systems."</em></sub></p>
+    </td>
+  </tr>
+</table>
 ## PRs & Upstream Patches
 
 ### Major Upstream — Merged & Approved
