@@ -1,20 +1,55 @@
-## Upstream Patches & PRs
+<table>
+  <tr>
+    <td width="67%" valign="top">
+      <h1>Roaim Khan</h1>
+      <p><strong>Software & Infrastructure Engineer · BSAI @ Air University</strong></p>
+      <p>
+        I build low-level systems, cloud-native infrastructure, and applied AI tooling—working across
+        <strong>C++</strong>, <strong>Python</strong>, and <strong>Go</strong> from container/GPU orchestration and
+        runtime internals to agentic execution systems and regular upstream open-source patches.
+      </p>
+      <p>
+        <strong>Focus:</strong> Kubernetes internals (<code>kubectl</code>, CSI, DRA), GPU scheduling & device plumbing,
+        distributed C++ training (LibTorch), and agentic/MCP tooling.<br />
+        <strong>Location:</strong> Islamabad, Pakistan · <strong>GitHub:</strong> <a href="https://github.com/Roaimkhan">@Roaimkhan</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/f117.png" alt="F-117 Nighthawk" />
+    </td>
+  </tr>
+</table>
 
-Regular contributions shipped across GPU/container orchestration, PyTorch internals, and open-source AI tooling.
+## PRs & Upstream Patches
 
-| Repository | PR | Scope & Impact | Status |
+### Major Upstream — Merged & Approved
+
+| Repository | PR | Title / Change | Status |
 | :--- | :--- | :--- | :--- |
-| `kubernetes-sigs/dra-driver-nvidia-gpu` | `#1657` | GPU SM clock-locking (`smLockedMHz`) via NVML in `gpu-kubelet-plugin` | `PATCH` |
-| `kubernetes/kubernetes` | `#141589` | Disallow label/annotation edits when `kubectl` `--list` is set | `MERGED` |
-| `kubernetes/kubernetes` | `#141743` | CSI storage volume health error handling | `PATCH` |
-| `kubernetes/kubernetes` | `#141479` | Document force-deleted pods as a DRA exclusivity edge case | `MERGED` |
-| `kubernetes-sigs/kueue` | `#14387` | Deep-copy resource quantity merging to stop mutation bugs | `MERGED` |
-| `volcano-sh/volcano` | `#5854` | Batch scheduling & workload execution fixes | `PATCH` |
-| `pytorch/pytorch` | `#176825` | Extend C++ tensor/device checks for `privateuse1` backends | `MERGED` |
-| `pytorch/pytorch` | — | Patches across `torch.onnx` & `torch._inductor` | `PATCH` |
-| `run-llama/workflows-py` | `#252` | Workflow execution & reliability fixes | `MERGED` |
-| `langchain-ai/langchain-google` | `#1548` | Google integration & SDK fixes | `MERGED` |
-| `google-gemini/gemini-cli` | `#15103` | CLI tooling & reliability fix | `MERGED` |
-| `opencv/opencv_contrib` | `#4020` | `contrib` module patch | `MERGED` |
+| `kubernetes/kubernetes` | `#141589` | `kubectl: disallow label and annotate modifications when --list is set` *(Sep 10)* | `MERGED` |
+| `kubernetes/kubernetes` | `#141479` | `docs(dra): document force-deleted pods as exclusivity edge case` *(Aug 31)* | `MERGED` |
+| `kubernetes-sigs/kueue` | `#14387` | `fix(resource): deep copy resolved quantities in merge` *(Aug 14)* | `MERGED` |
+| `pytorch/pytorch` | `#176825` | `feat: Extend device checks to support privateuse1 for shared at::native...` *(Apr 2)* | `MERGED` |
+| `opencv/opencv_contrib` | `#4020` | `Fix: preserve _min_disp in DisparityWLSFilterImpl init()` *(Oct 11, 2025)* | `MERGED` |
+| `run-llama/llama_index` | `#20615` | `feat(tools): add Moss search engine integration` *(Feb 6)* | `MERGED` |
+| `run-llama/llama_index` | `#20596` | `fix(agent): handle empty LLM responses with retry logic and add test cases` *(Feb 2)* | `MERGED` |
+| `run-llama/llama_index` | `#20600` | `test(tei-rerank): add test coverage for rerank retry coverage` *(Feb 2)* | `MERGED` |
+| `run-llama/llama_index` | `#20588` | `fix(decorator):adds logic to llm_retry_decorator for async methods.` *(Jan 30)* | `MERGED` |
+| `run-llama/llama_index` | `#20560` | `fix(nvidia-rerank): fix initialization logic for on-prem auth` *(Jan 28)* | `MERGED` |
+| `run-llama/llama_index` | `#20535` | `fix(dashscope): remove empty tool_calls from assistant messages` *(Jan 26)* | `MERGED` |
+| `langchain-ai/langchain-google` | `#1548` | `docs: Updating default location for vertexai` *(Feb 2)* | `MERGED` |
+| `google-gemini/gemini-cli` | `#15103` | `Docs` *(Dec 17, 2025)* | `MERGED` |
+| `kubernetes/kubernetes` | `#141743` | `pkg/volume/csi: handle unrecognized volume health conditions and record health metrics` *(Open · Sep 1)* | `APPROVED` |
+| `volcano-sh/volcano` | `#5854` | `scheduler/framework: restore pod node name on unallocate` *(Open · Aug 12)* | `APPROVED` |
 
-> **Focus areas:** Low-level device/driver plumbing, Kubernetes scheduling & DRA/CSI internals, C++/runtime backend support, and production agentic tooling.
+### Other Closed & Project PRs
+
+| Repository | PR | Title / Change | Status |
+| :--- | :--- | :--- | :--- |
+| `kubeflow/sdk` | `#330` | `fix: replace mutable default set with None in wait_for_job_status` *(Oct 25)* | `CLOSED` |
+| `google-gemini/gemini-cli` | `#19749` | `feat: add command context to BeforeAgent and AfterAgent hooks` *(Mar 16)* | `CLOSED` |
+| `google-gemini/gemini-cli` | `#19973` | `feat(config): make API retry settings configurable` *(Feb 24)* | `CLOSED` |
+| `Roaimkhan/insight_to_action` | `#2` | `Update README header to remove subtitle` *(Jul 30)* | `MERGED` |
+| `Roaimkhan/insight_to_action` | `#1` | `Correct punctuation in README.md` *(Jul 30)* | `MERGED` |
+| `Roaimkhan/3D-MODEL-GENERATOR` | `#1` | `feat: implemented start_preview_task and get_preview_task without making them endpoints` *(Apr 22)* | `MERGED` |
+| `Roaimkhan/mock-hackathon` | `#1` | `Implementing Research Agent` *(Apr 17)* | `MERGED` |
