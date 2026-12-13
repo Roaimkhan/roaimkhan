@@ -15,6 +15,7 @@
       </p>
     </td>
     <td width="33%" valign="top">
+      <br>
       <img src="./assets/f117.png" alt="F-117 Nighthawk" />
      <p align="center"><em>"We don't rise to the level of our goals,<br />we fall to the level of our systems."</em></p>
     </td>
