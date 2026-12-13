@@ -22,7 +22,6 @@
     </td>
   </tr>
 </table>
-## PRs & Upstream Patches
 
 ### Major Upstream — Merged & Approved
 
