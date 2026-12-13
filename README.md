@@ -41,15 +41,3 @@
 | `google-gemini/gemini-cli` | `#15103` | `Docs` *(Dec 17, 2025)* | `MERGED` |
 | `kubernetes/kubernetes` | `#141743` | `pkg/volume/csi: handle unrecognized volume health conditions and record health metrics` *(Open · Sep 1)* | `APPROVED` |
 | `volcano-sh/volcano` | `#5854` | `scheduler/framework: restore pod node name on unallocate` *(Open · Aug 12)* | `APPROVED` |
-
-### Other Closed & Project PRs
-
-| Repository | PR | Title / Change | Status |
-| :--- | :--- | :--- | :--- |
-| `kubeflow/sdk` | `#330` | `fix: replace mutable default set with None in wait_for_job_status` *(Oct 25)* | `CLOSED` |
-| `google-gemini/gemini-cli` | `#19749` | `feat: add command context to BeforeAgent and AfterAgent hooks` *(Mar 16)* | `CLOSED` |
-| `google-gemini/gemini-cli` | `#19973` | `feat(config): make API retry settings configurable` *(Feb 24)* | `CLOSED` |
-| `Roaimkhan/insight_to_action` | `#2` | `Update README header to remove subtitle` *(Jul 30)* | `MERGED` |
-| `Roaimkhan/insight_to_action` | `#1` | `Correct punctuation in README.md` *(Jul 30)* | `MERGED` |
-| `Roaimkhan/3D-MODEL-GENERATOR` | `#1` | `feat: implemented start_preview_task and get_preview_task without making them endpoints` *(Apr 22)* | `MERGED` |
-| `Roaimkhan/mock-hackathon` | `#1` | `Implementing Research Agent` *(Apr 17)* | `MERGED` |
