@@ -25,7 +25,7 @@
 
 ## Upstream Open-Source Contributions
 
-**21 upstream PRs across Kubernetes, cloud-native infrastructure, AI frameworks, and systems engineering.**
+**22 upstream PRs across Kubernetes, cloud-native infrastructure, AI frameworks, and systems engineering.**
 
 | Repository | PR | Contribution | Engineering Impact | Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -37,6 +37,7 @@
 | `volcano-sh/volcano` | [#5854](https://github.com/volcano-sh/volcano/pull/5854) | Restore Pod node name during unallocation | Addressed scheduler state restoration during resource unallocation. | Approved |
 | `pytorch/pytorch` | [#176825](https://github.com/pytorch/pytorch/pull/176825) | `PrivateUse1` support across native ATen operators | Extended device compatibility checks across seven native operators. | **Merged** |
 | `opencv/opencv_contrib` | [#4020](https://github.com/opencv/opencv_contrib/pull/4020) | Preserve `_min_disp` during disparity filter initialization | Fixed parameter preservation in `DisparityWLSFilterImpl`. | **Merged** |
+| `meshery/meshery` | [#25580](https://github.com/meshery/meshery/pull/25580) | Update loading message persistence to use `window.Loader` | Aligned UI extensibility docs with current `window.Loader` behavior and removed stale imports. | **Merged** |
 | `run-llama/llama_index` | [#20615](https://github.com/run-llama/llama_index/pull/20615) | Moss search engine integration | Added a new search-engine integration to the LlamaIndex tools ecosystem. | **Merged** |
 | `run-llama/llama_index` | [#20596](https://github.com/run-llama/llama_index/pull/20596) | Empty LLM response retry handling | Improved agent resilience against empty model responses with regression tests. | **Merged** |
 | `run-llama/llama_index` | [#20600](https://github.com/run-llama/llama_index/pull/20600) | TEI reranker retry test coverage | Strengthened reliability coverage for reranking retry behavior. | **Merged** |
